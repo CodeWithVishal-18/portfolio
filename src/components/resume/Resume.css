@@ -25,6 +25,15 @@ margin-bottom:30px;
 
 .resume-download{
 margin-bottom:30px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+/* "Open Resume" is only needed on mobile, where PDFs don't render inside iframes */
+.view-btn{
+display:none;
 }
 
 .download-btn{
@@ -75,7 +84,11 @@ border:none;
 @media(max-width:768px){
 
 .resume-preview{
-height:500px;
+display:none;
+}
+
+.view-btn{
+display:inline-flex;
 }
 
 }

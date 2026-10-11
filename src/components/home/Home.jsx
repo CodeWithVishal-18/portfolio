@@ -31,13 +31,13 @@ let Home = memo(() => {
                     as a Full Stack Developer.</p>
           <div className="home-buttons">
             <Link to={"/projects"} className="btn primary">View Projects</Link>
-            <Link to={"/resume"} className="btn secondary" download>Download Resume</Link>
+            <a href="/Resume.pdf" className="btn secondary" download="Vishal_Shukla_Resume.pdf">Download Resume</a>
           </div>
 
           <div className="home-socials">
             <a href="https://github.com/CodeWithVishal-18" target="_blank" rel="noreferrer"><i className="bi bi-github"></i></a>
             <a href="https://www.linkedin.com/in/vishal-shukla-1818vk" target="_blank" rel="noreferrer"><i className="bi bi-linkedin"></i></a>
-            <a href="mailto:vishal.shuklaji45@gmail.com" target="_blank" rel="noreferrer"><i className="bi bi-envelope-fill"></i></a>
+            <a href="mailto:vishal.shuklaji45@gmail.com"><i className="bi bi-envelope-fill"></i></a>
           </div>
         </div>
         <div className="hero-bg-section">
