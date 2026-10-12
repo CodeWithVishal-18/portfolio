@@ -1,7 +1,7 @@
 import React, { memo } from "react";
 import "./Resume.css";
 
-const RESUME_URL = "/Resume.pdf";
+const RESUME_URL = "/Vishal_Shukla_Resume.pdf";
 
 let Resume = memo(() => {
   return (

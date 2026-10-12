@@ -31,7 +31,7 @@ let Home = memo(() => {
                     as a Full Stack Developer.</p>
           <div className="home-buttons">
             <Link to={"/projects"} className="btn primary">View Projects</Link>
-            <a href="/Resume.pdf" className="btn secondary" download="Vishal_Shukla_Resume.pdf">Download Resume</a>
+            <a href="/Vishal_Shukla_Resume.pdf" className="btn secondary" download="Vishal_Shukla_Resume.pdf">Download Resume</a>
           </div>
 
           <div className="home-socials">
