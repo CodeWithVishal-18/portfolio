@@ -71,6 +71,7 @@ let projects = [
 let Projects = memo(() => {
     return (
         <section className="projects-section container" id="projects">
+            <title>Projects | Vishal Shukla</title>
             <h2 className="projects-title">My <span>Projects</span></h2>
             <p className="projects-subtitle">A selection of projects I've built while learning modern technologies.</p>
             <div className="row">

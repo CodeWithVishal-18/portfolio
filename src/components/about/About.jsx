@@ -21,6 +21,7 @@ const technologies = [
 const About = memo(() => {
     return (
         <section className="about-section container" id="about">
+            <title>About | Vishal Shukla</title>
             <div className="section-heading text-center">
                 <h2>About <span>Me</span></h2>
             </div>

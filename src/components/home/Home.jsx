@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 let Home = memo(() => {
   return (
     <section className="home-section" id="home">
+        <title>Vishal Shukla | Full Stack Developer</title>
       <div className="home-inner">
 
         <div className="home-text">

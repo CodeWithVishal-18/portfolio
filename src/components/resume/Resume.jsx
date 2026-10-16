@@ -6,6 +6,7 @@ const RESUME_URL = "/Vishal_Shukla_Resume.pdf";
 let Resume = memo(() => {
   return (
     <section className="resume-section container" id="resume">
+        <title>Resume | Vishal Shukla</title>
 
       <h2 className="resume-title">My <span>Resume</span></h2>
 
