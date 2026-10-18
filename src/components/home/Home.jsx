@@ -12,7 +12,7 @@ let Home = memo(() => {
         <div className="home-text">
           <p className="home-greeting">
             Hi There!{" "}
-            <span style={{   display: "inline-block",   animation: "waveHand 2.5s ease-in-out infinite" }} > 👋🏻 </span>
+            <span aria-hidden="true" style={{   display: "inline-block",   animation: "waveHand 2.5s ease-in-out infinite" }} > 👋🏻 </span>
           </p>
 
           <h1 className="home-name">I'M <span className="name-highlight">VISHAL SHUKLA</span></h1>
@@ -36,9 +36,9 @@ let Home = memo(() => {
           </div>
 
           <div className="home-socials">
-            <a href="https://github.com/CodeWithVishal-18" target="_blank" rel="noreferrer"><i className="bi bi-github"></i></a>
-            <a href="https://www.linkedin.com/in/vishal-shukla-1818vk" target="_blank" rel="noreferrer"><i className="bi bi-linkedin"></i></a>
-            <a href="mailto:vishal.shuklaji45@gmail.com"><i className="bi bi-envelope-fill"></i></a>
+            <a href="https://github.com/CodeWithVishal-18" target="_blank" rel="noreferrer" aria-label="GitHub profile"><i className="bi bi-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/vishal-shukla-1818vk" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><i className="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="mailto:vishal.shuklaji45@gmail.com" aria-label="Send me an email"><i className="bi bi-envelope-fill" aria-hidden="true"></i></a>
           </div>
         </div>
         <div className="hero-bg-section">

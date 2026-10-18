@@ -16,9 +16,9 @@ let ProjectCard = memo(({ title, description, image, github, demo, tech }) => {
                     ))}
                 </div>
                 <div className="project-buttons d-flex justify-content-between">
-                    <a href={github} target="_blank" rel="noreferrer" className="github"><i className="devicon-github-original"></i></a>
+                    <a href={github} target="_blank" rel="noreferrer" className="github" aria-label={`${title} source code on GitHub`} title="Source code"><i className="devicon-github-original" aria-hidden="true"></i></a>
 
-                    <a href={demo} target="_blank" rel="noreferrer" className="livedemo"><i className="bi bi-box-arrow-up-right"></i></a>
+                    <a href={demo} target="_blank" rel="noreferrer" className="livedemo" aria-label={`${title} live demo`} title="Live demo"><i className="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
