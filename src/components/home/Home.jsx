@@ -3,6 +3,10 @@ import "./Home.css";
 import { Typewriter } from "react-simple-typewriter";
 import { Link } from "react-router-dom";
 
+const prefersReducedMotion =
+  typeof window !== "undefined" &&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 let Home = memo(() => {
   return (
     <section className="home-section" id="home">
@@ -17,14 +21,14 @@ let Home = memo(() => {
 
           <h1 className="home-name">I'M <span className="name-highlight">VISHAL SHUKLA</span></h1>
           <div className="home-role">
-            <Typewriter
+            {prefersReducedMotion ? "Full Stack Developer" : <Typewriter
               words={[
                 "Full Stack Developer",
                 "React Developer",
                 "Problem Solver",
                 "Full Stack Development Instructor",
                 "Freelancer"
-              ]} loop={0} cursor cursorStyle="|" typeSpeed={80} deleteSpeed={50} delaySpeed={1500}/>
+              ]} loop={0} cursor cursorStyle="|" typeSpeed={80} deleteSpeed={50} delaySpeed={1500}/>}
           </div>
 
           <p className="home-tagline">Passionate about building modern web applications,
