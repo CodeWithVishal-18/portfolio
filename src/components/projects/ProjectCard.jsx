@@ -11,8 +11,8 @@ let ProjectCard = memo(({ title, description, image, github, demo, tech }) => {
                 <p>{description}</p>
 
                 <div className="tech-stack">
-                    {tech.map((item, index) => (
-                        <span key={index}>{item}</span>
+                    {tech.map((item) => (
+                        <span key={item}>{item}</span>
                     ))}
                 </div>
                 <div className="project-buttons d-flex justify-content-between">
