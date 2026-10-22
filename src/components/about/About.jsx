@@ -1,22 +1,7 @@
 import React, { memo } from "react";
 import ProfileCard from "../../component/ProfileCard";
 import "./About.css";
-
-const technologies = [
-    { icon: "devicon-java-plain colored", name: "Java" },
-    { icon: "devicon-javascript-plain colored", name: "JavaScript" },
-    { icon: "devicon-python-plain colored", name: "Python" },
-    { icon: "devicon-react-original colored", name: "React.js" },
-    { icon: "devicon-nextjs-plain", name: "Next.js" },
-    { icon: "devicon-typescript-plain colored", name: "TypeScript" },
-    { icon: "devicon-spring-plain colored", name: "Spring Boot" },
-    { icon: "devicon-mysql-plain colored", name: "MySQL" },
-    { icon: "devicon-bootstrap-plain colored", name: "Bootstrap" },
-    { icon: "devicon-git-plain colored", name: "Git" },
-    { icon: "devicon-github-original", name: "GitHub" },
-    { icon: "devicon-amazonwebservices-plain colored", name: "AWS" },
-    { icon: "devicon-vscode-plain colored", name: "VS Code" }
-];
+import { technologies, highlights } from "../../data/about";
 
 const About = memo(() => {
     return (
@@ -115,9 +100,9 @@ const About = memo(() => {
                 </div>
 
                 <div className="tech-grid">
-                    {technologies.map((tech, index) => (
-                        <div className="tech-card" key={index} >
-                            <i className={tech.icon}></i>
+                    {technologies.map((tech) => (
+                        <div className="tech-card" key={tech.name}>
+                            <i className={tech.icon} aria-hidden="true"></i>
                             <span>{tech.name}</span>
                         </div>
                     ))}
@@ -130,33 +115,14 @@ const About = memo(() => {
                 </div>
 
                 <div className="row g-4">
-                    <div className="col-md-3 col-6">
-                        <div className="achievement-card">
-                            <h2>10+</h2>
-                            <p>Projects Built</p>
+                    {highlights.map((item) => (
+                        <div className="col-md-3 col-6" key={item.label}>
+                            <div className="achievement-card">
+                                <h2>{item.value}</h2>
+                                <p>{item.label}</p>
+                            </div>
                         </div>
-                    </div>
-
-                    <div className="col-md-3 col-6">
-                        <div className="achievement-card">
-                            <h2>15+</h2>
-                            <p>Technologies</p>
-                        </div>
-                    </div>
-
-                    <div className="col-md-3 col-6">
-                        <div className="achievement-card">
-                            <h2>100+</h2>
-                            <p>DSA Problems</p>
-                        </div>
-                    </div>
-
-                    <div className="col-md-3 col-6">
-                        <div className="achievement-card">
-                            <h2>∞</h2>
-                            <p>Continuous Learning</p>
-                        </div>
-                    </div>
+                    ))}
                 </div>
             </div>
         </section>
