@@ -5,6 +5,7 @@ import "./App.css"
 export default function Navbar() {
 
   let [scrolled, setScrolled] = useState(false)
+  let [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
     let handleScroll = () => {
@@ -20,12 +21,7 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
-  let closeNavbar = () => {
-    let navbar = document.querySelector(".navbar-collapse")
-    if (navbar.classList.contains("show")) {
-      navbar.classList.remove("show")
-    }
-  }
+  let closeNavbar = () => setMenuOpen(false)
 
   let navLinkStyle = ({ isActive }) =>
     "nav-link nav-hover " + (isActive ? "active-link" : "")
@@ -36,14 +32,14 @@ export default function Navbar() {
         }`}>
       <div className="container-fluid">
 
-        <Link className="navbar-brand fw-bold text-light fs-4" to="/">
+        <Link className="navbar-brand fw-bold text-light fs-4" to="/" onClick={closeNavbar}>
           VS
         </Link>
 
-        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+        <button className="navbar-toggler" type="button" onClick={() => setMenuOpen(open => !open)} aria-controls="navbarNav" aria-expanded={menuOpen} aria-label="Toggle navigation">
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div className="collapse navbar-collapse" id="navbarNav">
+        <div className={`collapse navbar-collapse ${menuOpen ? "show" : ""}`} id="navbarNav">
           <ul className="navbar-nav ms-auto gap-lg-4">
             <li className="nav-item">
               <NavLink to="/" className={navLinkStyle} onClick={closeNavbar} style={{ color: "white" }}>
