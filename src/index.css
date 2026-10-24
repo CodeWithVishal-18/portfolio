@@ -1,0 +1,40 @@
+/* ---------- Theme ---------- */
+:root {
+  --accent: #00f5a0;
+  --accent-2: #7b61ff;
+  --accent-3: #00d9ff;
+  --bg: #0b0f14;
+  --surface: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.09);
+  --text-muted: #9ca3af;
+  --gradient: linear-gradient(90deg, var(--accent), var(--accent-3) 55%, var(--accent-2));
+  --font-heading: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+.gradient-text {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+::selection {
+  background: var(--accent);
+  color: #000;
+}
+
