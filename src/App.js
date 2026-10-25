@@ -6,12 +6,12 @@ import Stars from './components/stars/Stars';
 
 export default function App() {
     return (
-        <div className="bg-dark text-light min-vh-100 d-flex flex-column container-fluid">
+        <div className="app-shell bg-dark text-light min-vh-100 d-flex flex-column container-fluid">
             <Stars/>
             <Navbar />
-            <div className="container flex-grow-1">
+            <main className="container flex-grow-1 position-relative">
                 <Outlet />
-            </div>
+            </main>
             <Footer />
         </div>
     )
