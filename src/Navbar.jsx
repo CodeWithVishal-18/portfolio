@@ -48,6 +48,11 @@ export default function Navbar() {
                 </NavLink>
               </li>
             ))}
+            <li className="nav-item">
+              <a href="mailto:vishal.shuklaji45@gmail.com" className="hire-btn" onClick={closeNavbar}>
+                <i className="bi bi-send-fill" aria-hidden="true"></i> Hire Me
+              </a>
+            </li>
           </ul>
         </div>
       </div>

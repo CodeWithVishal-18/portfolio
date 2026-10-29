@@ -50,6 +50,25 @@
   font-weight: 500;
 }
 
+.hire-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #04130d;
+  background: var(--accent);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.hire-btn:hover {
+  color: #04130d;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(0, 245, 160, 0.4);
+}
 
 .nav-hover {
   position: relative;
@@ -118,6 +137,10 @@
     border-radius: 14px;
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .hire-btn {
+    margin-top: 6px;
   }
 
   .navbar-nav {
