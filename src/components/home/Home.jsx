@@ -7,49 +7,89 @@ const prefersReducedMotion =
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const socials = [
+  { href: "https://github.com/CodeWithVishal-18", icon: "bi-github", label: "GitHub profile" },
+  { href: "https://www.linkedin.com/in/vishal-shukla-1818vk", icon: "bi-linkedin", label: "LinkedIn profile" },
+  { href: "mailto:vishal.shuklaji45@gmail.com", icon: "bi-envelope-fill", label: "Send me an email" },
+];
+
 let Home = memo(() => {
   return (
-    <section className="home-section" id="home">
-        <title>Vishal Shukla | Full Stack Developer</title>
-      <div className="home-inner">
+    <>
+      <title>Vishal Shukla | Full Stack Developer</title>
 
-        <div className="home-text">
-          <p className="home-greeting">
-            Hi There!{" "}
-            <span aria-hidden="true" style={{   display: "inline-block",   animation: "waveHand 2.5s ease-in-out infinite" }} > 👋🏻 </span>
-          </p>
+      {/* ---------- Hero ---------- */}
+      <section className="home-section" id="home">
+        <div className="home-inner">
 
-          <h1 className="home-name">I'M <span className="name-highlight">VISHAL SHUKLA</span></h1>
-          <div className="home-role">
-            {prefersReducedMotion ? "Full Stack Developer" : <Typewriter
-              words={[
-                "Full Stack Developer",
-                "React Developer",
-                "Problem Solver",
-                "Full Stack Development Instructor",
-                "Freelancer"
-              ]} loop={0} cursor cursorStyle="|" typeSpeed={80} deleteSpeed={50} delaySpeed={1500}/>}
+          <div className="home-text">
+            <div className="status-badge">
+              <span className="status-dot" aria-hidden="true"></span>
+              Available for full-time roles &amp; freelance
+            </div>
+
+            <p className="home-greeting">
+              Hi there!{" "}
+              <span className="wave" aria-hidden="true">👋🏻</span>
+            </p>
+
+            <h1 className="home-name">
+              I'm <span className="gradient-text">Vishal Shukla</span>
+            </h1>
+
+            <div className="home-role">
+              <span className="role-prefix" aria-hidden="true">&gt;_</span>
+              {prefersReducedMotion ? "Full Stack Developer" : <Typewriter
+                words={[
+                  "Full Stack Developer",
+                  "React Developer",
+                  "Problem Solver",
+                  "Full Stack Development Instructor",
+                  "Freelancer"
+                ]} loop={0} cursor cursorStyle="|" typeSpeed={80} deleteSpeed={50} delaySpeed={1500} />}
+            </div>
+
+            <p className="home-tagline">
+              I build fast, responsive web apps with <strong>React</strong>, <strong>Next.js</strong>,{" "}
+              <strong>Java</strong> and <strong>Spring Boot</strong>, from pixel-perfect interfaces
+              to the APIs behind them.
+            </p>
+
+            <div className="home-buttons">
+              <Link to="/projects" className="cta-btn primary">
+                View Projects <i className="bi bi-arrow-right" aria-hidden="true"></i>
+              </Link>
+              <a href="/Vishal_Shukla_Resume.pdf" className="cta-btn ghost" download="Vishal_Shukla_Resume.pdf">
+                <i className="bi bi-download" aria-hidden="true"></i> Download Resume
+              </a>
+            </div>
+
+            <div className="home-socials">
+              {socials.map((s) => (
+                <a
+                  key={s.label}
+                  href={s.href}
+                  aria-label={s.label}
+                  {...(s.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
+                >
+                  <i className={`bi ${s.icon}`} aria-hidden="true"></i>
+                </a>
+              ))}
+            </div>
           </div>
 
-          <p className="home-tagline">Passionate about building modern web applications,
-                    solving real-world problems and continuously improving
-                    as a Full Stack Developer.</p>
-          <div className="home-buttons">
-            <Link to={"/projects"} className="btn primary">View Projects</Link>
-            <a href="/Vishal_Shukla_Resume.pdf" className="btn secondary" download="Vishal_Shukla_Resume.pdf">Download Resume</a>
-          </div>
-
-          <div className="home-socials">
-            <a href="https://github.com/CodeWithVishal-18" target="_blank" rel="noreferrer" aria-label="GitHub profile"><i className="bi bi-github" aria-hidden="true"></i></a>
-            <a href="https://www.linkedin.com/in/vishal-shukla-1818vk" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><i className="bi bi-linkedin" aria-hidden="true"></i></a>
-            <a href="mailto:vishal.shuklaji45@gmail.com" aria-label="Send me an email"><i className="bi bi-envelope-fill" aria-hidden="true"></i></a>
+          <div className="hero-bg-section">
+            <div className="hero-glow" aria-hidden="true"></div>
+            <img src="hero-bg.svg" alt="Illustration of the technologies I work with" />
           </div>
         </div>
-        <div className="hero-bg-section">
-          <img src="hero-bg.svg" alt="Hero Illustration" />
-        </div>
-      </div>
-    </section>
+
+        <a href="#stats" className="scroll-indicator" aria-label="Scroll down">
+          <span className="mouse"><span className="wheel"></span></span>
+        </a>
+      </section>
+
+    </>
   )
 })
 
