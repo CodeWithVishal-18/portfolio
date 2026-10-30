@@ -219,6 +219,57 @@
     100% { transform: translateY(12px); opacity: 0; }
 }
 
+/* ---------- Blocks below the hero ---------- */
+.home-block {
+    padding: 70px 0;
+}
+
+.block-heading {
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.block-heading h2,
+.cta-card h2 {
+    font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+    font-weight: 700;
+}
+
+.block-heading p {
+    color: var(--text-muted);
+    margin: 10px auto 0;
+    max-width: 560px;
+}
+
+/* Stats */
+.stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    scroll-margin-top: 90px;
+}
+
+.stat {
+    text-align: center;
+    padding: 28px 16px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.stat-value {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stat-label {
+    margin-top: 6px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 992px) {
     .home-inner {

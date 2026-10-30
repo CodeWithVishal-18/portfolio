@@ -2,6 +2,9 @@ import React, { memo } from "react";
 import "./Home.css";
 import { Typewriter } from "react-simple-typewriter";
 import { Link } from "react-router-dom";
+import Reveal from "../common/Reveal";
+import CountUp from "../common/CountUp";
+import { highlights } from "../../data/about";
 
 const prefersReducedMotion =
   typeof window !== "undefined" &&
@@ -87,6 +90,16 @@ let Home = memo(() => {
         <a href="#stats" className="scroll-indicator" aria-label="Scroll down">
           <span className="mouse"><span className="wheel"></span></span>
         </a>
+      </section>
+
+      {/* ---------- Stats ---------- */}
+      <section className="home-block stats-strip" id="stats">
+        {highlights.map((item, i) => (
+          <Reveal className="stat" key={item.label} delay={i * 100}>
+            <div className="stat-value gradient-text"><CountUp value={item.value} /></div>
+            <div className="stat-label">{item.label}</div>
+          </Reveal>
+        ))}
       </section>
 
     </>
