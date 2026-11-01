@@ -1,11 +1,12 @@
 import React, { memo } from "react";
 import "./Project.css";
 
-let ProjectCard = memo(({ title, description, image, github, demo, tech }) => {
+let ProjectCard = memo(({ title, description, image, github, demo, tech, featured }) => {
     return (
         <article className="project-card">
             <div className="project-image-wrapper">
                 <img src={image} alt={`Screenshot of ${title}`} loading="lazy" />
+                {featured && <span className="featured-badge"><i className="bi bi-star-fill" aria-hidden="true"></i> Featured</span>}
             </div>
             <div className="project-content">
                 <h3 className="project-title">{title}</h3>

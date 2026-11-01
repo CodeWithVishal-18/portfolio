@@ -2,6 +2,7 @@
 const projects = [
     {
         title: "CodeSaarthi",
+        featured: true,
         description:
             "CodeSaarthi is an interactive full-stack learning platform that provides a structured roadmap for mastering web development. It includes topic-wise learning, quizzes, logic-building problems, and cheatsheets to enhance both conceptual understanding and problem-solving skills, making it ideal for beginners and interview preparation.",
         image: "/projects/codesaarthi.webp",
@@ -11,6 +12,7 @@ const projects = [
     },
     {
         title: "UtilityVerse",
+        featured: true,
         description:
             "UtilityVerse is a modern utility dashboard that helps users manage daily tasks, format text, test knowledge with quizzes, and track job applications - all in one fast and minimal interface",
         image: "/projects/utilityverse.webp",
@@ -20,6 +22,7 @@ const projects = [
     },
     {
         title: "JapMala - Counter App",
+        featured: true,
         description:
             "A mobile-first digital Jap Mala that helps users track mantra chanting with customizable counts and provides a collection of mantras for different deities in a simple, distraction-free interface.",
         image: "/projects/japmala.webp",

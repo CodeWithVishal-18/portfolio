@@ -132,6 +132,23 @@
     transform: scale(1.06);
 }
 
+.featured-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #04130d;
+    background: var(--accent);
+    box-shadow: 0 4px 14px rgba(0, 245, 160, 0.4);
+}
+
 .project-content {
     padding: 22px;
     display: flex;
