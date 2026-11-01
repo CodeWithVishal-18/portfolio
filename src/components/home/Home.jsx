@@ -4,11 +4,15 @@ import { Typewriter } from "react-simple-typewriter";
 import { Link } from "react-router-dom";
 import Reveal from "../common/Reveal";
 import CountUp from "../common/CountUp";
+import ProjectCard from "../projects/ProjectCard";
+import projects from "../../data/projects";
 import { highlights } from "../../data/about";
 
 const prefersReducedMotion =
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const featuredProjects = projects.filter((p) => p.featured).slice(0, 3);
 
 const socials = [
   { href: "https://github.com/CodeWithVishal-18", icon: "bi-github", label: "GitHub profile" },
@@ -100,6 +104,29 @@ let Home = memo(() => {
             <div className="stat-label">{item.label}</div>
           </Reveal>
         ))}
+      </section>
+
+      {/* ---------- Featured projects ---------- */}
+      <section className="home-block">
+        <Reveal className="block-heading">
+          <span className="section-eyebrow">Featured work</span>
+          <h2>Things I've <span className="gradient-text">built</span></h2>
+          <p>A few projects I'm proud of. Each one is live, so try them out.</p>
+        </Reveal>
+
+        <div className="row g-4">
+          {featuredProjects.map((project, i) => (
+            <Reveal className="col-lg-4 col-md-6" key={project.title} delay={i * 120}>
+              <ProjectCard {...project} />
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal className="text-center mt-5">
+          <Link to="/projects" className="cta-btn ghost">
+            See all projects <i className="bi bi-arrow-right" aria-hidden="true"></i>
+          </Link>
+        </Reveal>
       </section>
 
     </>
