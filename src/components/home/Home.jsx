@@ -6,7 +6,7 @@ import Reveal from "../common/Reveal";
 import CountUp from "../common/CountUp";
 import ProjectCard from "../projects/ProjectCard";
 import projects from "../../data/projects";
-import { highlights } from "../../data/about";
+import { technologies, highlights } from "../../data/about";
 
 const prefersReducedMotion =
   typeof window !== "undefined" &&
@@ -127,6 +127,25 @@ let Home = memo(() => {
             See all projects <i className="bi bi-arrow-right" aria-hidden="true"></i>
           </Link>
         </Reveal>
+      </section>
+
+      {/* ---------- Tech marquee ---------- */}
+      <section className="home-block">
+        <Reveal className="block-heading">
+          <span className="section-eyebrow">Toolbox</span>
+          <h2>Tech I <span className="gradient-text">work with</span></h2>
+        </Reveal>
+
+        <div className="marquee" aria-label="Technologies I use">
+          <div className="marquee-track">
+            {[...technologies, ...technologies].map((tech, i) => (
+              <div className="marquee-item" key={`${tech.name}-${i}`} aria-hidden={i >= technologies.length}>
+                <i className={tech.icon} aria-hidden="true"></i>
+                <span>{tech.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
     </>
