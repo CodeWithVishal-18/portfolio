@@ -148,6 +148,25 @@ let Home = memo(() => {
         </div>
       </section>
 
+      {/* ---------- Call to action ---------- */}
+      <section className="home-block">
+        <Reveal className="cta-card">
+          <span className="section-eyebrow">What's next?</span>
+          <h2>Let's build something <span className="gradient-text">great together</span></h2>
+          <p>
+            I'm open to full-time roles, internships and freelance projects.
+            Whether you have a role to fill or an idea to ship, my inbox is open.
+          </p>
+          <div className="home-buttons justify-content-center">
+            <a href="mailto:vishal.shuklaji45@gmail.com" className="cta-btn primary">
+              <i className="bi bi-envelope-fill" aria-hidden="true"></i> Say hello
+            </a>
+            <a href="https://www.linkedin.com/in/vishal-shukla-1818vk" target="_blank" rel="noreferrer" className="cta-btn ghost">
+              <i className="bi bi-linkedin" aria-hidden="true"></i> Connect on LinkedIn
+            </a>
+          </div>
+        </Reveal>
+      </section>
     </>
   )
 })
