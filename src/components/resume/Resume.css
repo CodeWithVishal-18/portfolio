@@ -1,5 +1,5 @@
 .resume-section{
-padding:120px 0;
+padding:130px 0 90px;
 text-align:center;
 color:white;
 }
@@ -7,14 +7,12 @@ color:white;
 /* TITLE */
 
 .resume-title{
-font-size:42px;
+font-size:clamp(2.2rem, 4.5vw, 3rem);
 font-weight:700;
 margin-bottom:10px;
 }
 
-.resume-title span{
-color:#00f5a0;
-}
+
 
 .resume-subtitle{
 color:#9ca3af;

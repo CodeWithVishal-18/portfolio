@@ -8,7 +8,8 @@ let Resume = memo(() => {
     <section className="resume-section container" id="resume">
         <title>Resume | Vishal Shukla</title>
 
-      <h2 className="resume-title">My <span>Resume</span></h2>
+      <span className="section-eyebrow">Experience &amp; education</span>
+      <h1 className="resume-title">My <span className="gradient-text">Resume</span></h1>
 
       <p className="resume-subtitle">You can preview my resume below or download it.</p>
       <div className="resume-download">

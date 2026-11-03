@@ -188,10 +188,16 @@
     margin-top: 12px;
 }
 
+/* Flex (not grid) so a short last row stays centred */
 .tech-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 22px;
+}
+
+.tech-grid > .tech-card {
+    flex: 0 1 165px;
 }
 
 .tech-card {
@@ -331,8 +337,11 @@
     }
 
     .tech-grid {
-        grid-template-columns: repeat(2, 1fr);
         gap: 18px;
+    }
+
+    .tech-grid > .tech-card {
+        flex-basis: calc(50% - 9px);
     }
 
     .tech-card {
@@ -386,8 +395,11 @@
     }
 
     .tech-grid {
-        grid-template-columns: repeat(2, 1fr);
         gap: 15px;
+    }
+
+    .tech-grid > .tech-card {
+        flex-basis: calc(50% - 7.5px);
     }
 
     .tech-card {
