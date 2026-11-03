@@ -20,14 +20,11 @@
     margin-bottom: 18px;
 }
 
+.section-heading h1,
 .section-heading h2 {
-    font-size: 52px;
+    font-size: clamp(2.4rem, 5vw, 3.25rem);
     font-weight: 700;
     margin-bottom: 18px;
-}
-
-.section-heading h2 span {
-    color: #00f5a0;
 }
 
 .section-heading p {

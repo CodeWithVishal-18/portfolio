@@ -2,13 +2,16 @@ import React, { memo } from "react";
 import ProfileCard from "../../component/ProfileCard";
 import "./About.css";
 import { technologies, highlights } from "../../data/about";
+import Reveal from "../common/Reveal";
+import CountUp from "../common/CountUp";
 
 const About = memo(() => {
     return (
         <section className="about-section container" id="about">
             <title>About | Vishal Shukla</title>
             <div className="section-heading text-center">
-                <h2>About <span>Me</span></h2>
+                <span className="section-eyebrow">Get to know me</span>
+                <h1 className="about-title">About <span className="gradient-text">Me</span></h1>
             </div>
 
             <div className="row align-items-center gy-5">
@@ -95,33 +98,35 @@ const About = memo(() => {
 
             <div className="tech-section">
                 <div className="text-center mb-5">
-                    <h2>My <span>Tech Stack</span></h2>
+                    <span className="section-eyebrow">Toolbox</span>
+                    <h2>My <span className="gradient-text">Tech Stack</span></h2>
                     <p>Technologies I use to build modern applications.</p>
                 </div>
 
                 <div className="tech-grid">
-                    {technologies.map((tech) => (
-                        <div className="tech-card" key={tech.name}>
+                    {technologies.map((tech, i) => (
+                        <Reveal className="tech-card" key={tech.name} delay={i * 40}>
                             <i className={tech.icon} aria-hidden="true"></i>
                             <span>{tech.name}</span>
-                        </div>
+                        </Reveal>
                     ))}
                 </div>
             </div>
 
             <div className="achievement-section">
                 <div className="text-center mb-5">
-                    <h2>Professional <span>Highlights</span></h2>
+                    <span className="section-eyebrow">By the numbers</span>
+                    <h2>Professional <span className="gradient-text">Highlights</span></h2>
                 </div>
 
                 <div className="row g-4">
-                    {highlights.map((item) => (
-                        <div className="col-md-3 col-6" key={item.label}>
+                    {highlights.map((item, i) => (
+                        <Reveal className="col-md-3 col-6" key={item.label} delay={i * 100}>
                             <div className="achievement-card">
-                                <h2>{item.value}</h2>
+                                <h2><CountUp value={item.value} /></h2>
                                 <p>{item.label}</p>
                             </div>
-                        </div>
+                        </Reveal>
                     ))}
                 </div>
             </div>
