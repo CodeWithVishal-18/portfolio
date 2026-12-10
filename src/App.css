@@ -27,6 +27,10 @@
   font-weight: 500;
 }
 
+.navbar .nav-link:focus {
+  color: #d1d5db;
+}
+
 .navbar .nav-link:hover,
 .navbar .nav-link.active-link {
   color: #fff;
@@ -41,7 +45,10 @@
   letter-spacing: 0.02em;
 }
 
-.brand-logo:hover {
+/* Bootstrap colours a focused (just clicked) link dark; keep it white */
+.brand-logo:hover,
+.brand-logo:focus,
+.brand-logo:active {
   color: #fff;
 }
 
@@ -116,10 +123,6 @@
 
 .navbar-toggler:focus {
   box-shadow: none;
-}
-
-.navbar-toggler-icon {
-  filter: invert(1);
 }
 
 .navbar-brand {

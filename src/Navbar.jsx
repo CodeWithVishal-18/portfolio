@@ -28,6 +28,7 @@ export default function Navbar() {
 
   return (
     <nav
+      data-bs-theme="dark"
       className={`navbar navbar-expand-lg fixed-top transition-navbar ${scrolled || menuOpen ? "navbar-glass navbar-shrink" : "navbar-transparent navbar-normal"
         }`}>
       <div className="container">
